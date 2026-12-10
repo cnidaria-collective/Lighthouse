@@ -20,6 +20,7 @@
         "updated": "[[SYSTEM]] updated!",
         "deleted": "Deleted [[SYSTEM]].",
         "links":{
+            "system": "My [[SYSTEMCAP]]",
             "search": "[[ALTERCAP]] Search",
             "rules": "[[SYSTEMCAP]] Rules",
             "wishlist": "Wishlist",

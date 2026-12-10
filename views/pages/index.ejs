@@ -83,7 +83,13 @@
                     <button id="login">Log In</button>
                     <div id="Wait" style="display:none"><img src="/img/svg/bubbles.svg" class="tinyimg"></div>
                 </form>
-                <% } %>   
+                <% } else { %>
+                <p>You are logged in!</p>
+                <ul class="padLinks">
+                    <li><a class="dyn linkbutton" title= "<%= strings.system.links.system %>" href="/system"><%= strings.system.links.system %></a></li>
+                    <li><a class="dyn linkbutton" title="<%= siteLanguage[session.language || "en"].comm %>" href="/system/communal-journal/"><%= siteLanguage[session.language || "en"].comm %></a></li>
+                </ul>
+                <% } %>
                 <% 
                 var altTerm;
                 var sysTerm;
